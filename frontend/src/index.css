@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #f6f4ef;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(238, 245, 244, 0.95) 0px, transparent 52%),
+      radial-gradient(at 100% 0%, rgba(255, 244, 237, 0.72) 0px, transparent 44%),
+      radial-gradient(at 100% 100%, rgba(238, 245, 244, 0.85) 0px, transparent 55%);
+    background-attachment: fixed;
+    color: #516669;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: #102327;
+  }
+}
+
+/* Atlas Editorial Logistics utility classes */
+.atlas-canvas {
+  background-color: #f6f4ef;
+  background-image:
+    radial-gradient(at 8% 4%, rgba(238, 245, 244, 0.92) 0px, transparent 50%),
+    radial-gradient(at 92% 6%, rgba(255, 244, 237, 0.75) 0px, transparent 42%),
+    radial-gradient(at 85% 96%, rgba(237, 250, 248, 0.85) 0px, transparent 50%);
+}
+
+.atlas-sidebar {
+  background: linear-gradient(180deg, #0b2a2c 0%, #0e3335 55%, #103b3d 100%);
+}
+
+.atlas-header {
+  background-color: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  position: sticky;
+  top: 0;
+}
+
+.atlas-header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #0d9488 0%, #ff6b4a 52%, #f59e0b 100%);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.atlas-cta {
+  background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+  box-shadow: 0 6px 18px rgba(15, 118, 110, 0.25);
+  transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.atlas-cta:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0d9488 0%, #ff6b4a 100%);
+  box-shadow: 0 8px 22px rgba(255, 107, 74, 0.28);
+  transform: translateY(-1px);
+}
+
+.atlas-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(16, 35, 39, 0.08);
+  box-shadow: 0 2px 16px rgba(11, 42, 44, 0.055), 0 1px 3px rgba(16, 35, 39, 0.035);
+}
+
+.atlas-table-head {
+  background-color: #f1f5f3;
+  color: #425a5d;
+  border-bottom: 1px solid #d7e4e1;
+}
+
+.atlas-table-row:nth-child(even) {
+  background-color: rgba(246, 244, 239, 0.42);
+}
+
+.atlas-table-row:hover {
+  background-color: #f0fdfa;
+}
+
+.atlas-input {
+  border: 1px solid #d5e0de;
+  background-color: #ffffff;
+  color: #102327;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.atlas-input:focus {
+  outline: none;
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.18);
+}
+
+/* Custom Leaflet polish */
+.leaflet-container {
+  font-family: 'Inter', system-ui, sans-serif;
+  z-index: 10;
+  border-radius: 0.75rem;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 28px rgba(11, 42, 44, 0.16);
+  border: 1px solid #d7e8e5;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+}
+
+.routeopt-marker {
+  background: transparent;
+  border: none;
+}
+
+/* Subtle fade-in animation */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide {
+  animation: fadeSlide 0.25s ease-out both;
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #eceae3;
+}
+::-webkit-scrollbar-thumb {
+  background: #b9cbc8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9488;
+}
