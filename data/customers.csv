@@ -1,0 +1,19 @@
+customer_id,name,latitude,longitude,demand
+C01,Yelahanka Retail Mart,13.1007,77.5963,28
+C02,Manyata Tech Park Cafe,13.0456,77.6203,34
+C03,RT Nagar Fresh Store,13.0213,77.5969,22
+C04,Malleshwaram Bazaar,13.0031,77.5643,30
+C05,Rajajinagar Depot Store,12.9982,77.5530,26
+C06,MG Road Central Plaza,12.9756,77.6066,40
+C07,Ulsoor Market Hub,12.9817,77.6285,18
+C08,Whitefield IT Logistics,12.9698,77.7499,42
+C09,Marathahalli Superstore,12.9569,77.7011,36
+C10,Brookefield Grocers,12.9675,77.7176,24
+C11,Koramangala 4th Block,12.9352,77.6245,32
+C12,HSR Layout Sector 2,12.9121,77.6446,35
+C13,BTM Layout 2nd Stage,12.9166,77.6101,25
+C14,Jayanagar 4th Block,12.9250,77.5938,29
+C15,Banashankari Mart,12.9255,77.5468,27
+C16,Bommanahalli Warehouse,12.9012,77.6247,30
+C17,Kudlu Gate Traders,12.8902,77.6410,20
+C18,Chandapura Supply Co,12.8012,77.7040,38

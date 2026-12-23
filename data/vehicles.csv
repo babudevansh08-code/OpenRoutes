@@ -1,0 +1,7 @@
+vehicle_id,capacity,depot_id,cost_per_km,fixed_cost,ownership_type,available
+V1,130,D1,12.5,200,leased,true
+V2,110,D1,18.5,450,spot,true
+V3,140,D2,13.0,220,leased,true
+V4,120,D2,19.0,480,spot,true
+V5,130,D3,12.8,210,leased,true
+V6,120,D3,18.0,420,spot,true
